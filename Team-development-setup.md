@@ -37,6 +37,16 @@ data:
 meaning: Data from THERMOMETER is 33 
 ```
 
+##### What I would do when i don't have sensor to connect to BLE Board
+You will use BLE_SENSOR_EMULATOR in short it allows your machine (PC) talk to BLE Board (ESP32) over serial and send data over BLE GATT
+BLE_SENSOR_EMULATOR are [located here]() is a Python script with serial comunication
+
+**```step to use```** 
+
+1. Config your **machine PORT** in the Python script
+1. hit enter :>
+1. base on while loop it will call BLE Board to send each package, you could re-configure to your liking
+
 ```mermaid
 sequenceDiagram
     participant IoT
