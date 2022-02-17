@@ -3,7 +3,17 @@ Here are some tips for you guys went setting up your local development
 ### FACT
 **Our app has a complex system between hardware and software divisions.**
 
-1. Mobile division
+#### 1. Mobile division
+**if you want to connect to BLE board, camera you has to use real device**
+1. UI side
+
+* This is for local UI/UX development 
+
+2. Integration side
+
+* This part you need to have BLE board has ours firmware install by the IoT team 
+* Flutter app is already pre-config BLE GATT profile to read custom BLE UUID [here](https://github.com/GDSC-HSU/gateway/blob/master/lib/config/constants/ble_desgin_constants.g.dart)
+
 #### 2. IoT division
 
 Flutter application as an testing suite for IoT BLE is hard-complex to develop "within our develop resource and time"
@@ -23,7 +33,7 @@ When you get familiar with LightBlue, you will be able to know that every time t
 BLE GATT:
  BLE_SERVICE_THERMOMETER_UUID: "00000B00-5226-4AE0-8977-656FD3C42DA2"
 data:
- 051 051 (ascii) => String: => 33
+ 051 051 (ascii) => String: => 33 (ascii decode to text)
 meaning: Data from THERMOMETER is 33 
 ```
 
