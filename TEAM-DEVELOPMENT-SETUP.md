@@ -4,7 +4,9 @@ Here are some tips for you guys went setting up your local development
 **Our app has a complex system between hardware and software divisions.** so we have to choice whether an easer way to develop our own domain
 
 #### 1. Mobile division
+
 **```still in working process```**
+
 **if you want to connect to BLE board, camera you has to use real device**
 1. UI side
 
