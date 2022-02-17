@@ -6,7 +6,7 @@ Here are some tips for you guys went setting up your local development
 1. Mobile division
 #### 2. IoT division
 
-Flutter application as an testing suite for IoT BLE is hard-complex to develop "within our develop recourse and time"
+Flutter application as an testing suite for IoT BLE is hard-complex to develop "within our develop resource and time"
 
 I suggest using [LightBlue® — Bluetooth Low Energy] [IOS](https://apps.apple.com/us/app/lightblue/id557428110) | [Android](https://play.google.com/store/apps/details?id=com.punchthrough.lightblueexplorer&hl=vi&gl=US) [Window,Mac] also avablie if your machine has BLE
 
