@@ -47,6 +47,8 @@ BLE_SENSOR_EMULATOR are [located here]() is a Python script with serial comunica
 1. hit enter :>
 1. base on while loop it will call BLE Board to send each package, you could re-configure to your liking
 
+=> if you still on LightBLue you will see the data been notify
+
 ```mermaid
 sequenceDiagram
     participant IoT
