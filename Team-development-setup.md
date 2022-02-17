@@ -14,10 +14,18 @@ We're using a custom BLE GATT profile which means the UUID will be hard to look 
 
 ```yml
 gatt_profile:
-  - BLE_SERVICE_PROXIMITY_UUID: "00000A00-5226-4AE0-8977-656FD3C42DA2"
+  - BLE_SERVICE_THERMOMETER_UUID: "00000B00-5226-4AE0-8977-656FD3C42DA2"
 ```
 
 When you get familiar with LightBlue, you will be able to know that every time the BLE board notify LightBlue will get it. But the format is kind of a mess so you have to decode it I suggest using a tool on the website http://www.unit-conversion.info/texttools/ascii/ to decode and see the value has been transfer over BLE protocol
+
+```yml
+BLE GATT:
+ BLE_SERVICE_THERMOMETER_UUID: "00000B00-5226-4AE0-8977-656FD3C42DA2"
+data:
+ 051 051 (ascii) => String: => 33
+meaning: Data from THERMOMETER is 33 
+```
 
 ```mermaid
 sequenceDiagram
