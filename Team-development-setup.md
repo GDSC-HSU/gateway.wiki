@@ -1,0 +1,1 @@
+Here some tips for you guys went setting up your local development
