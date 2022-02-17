@@ -30,7 +30,7 @@ gatt_profile:
   - BLE_SERVICE_THERMOMETER_UUID: "00000B00-5226-4AE0-8977-656FD3C42DA2"
 ```
 
-When you get familiar with LightBlue, you will be able to know that every time the BLE board notify LightBlue will get it. But the format is kind of a mess so you have to decode it I suggest using a tool on the website http://www.unit-conversion.info/texttools/ascii/ to decode and see the value has been transfer over BLE protocol
+When you get familiar with LightBlue, you will be able to know that every time the BLE board notify LightBlue will get it. But the format is kind of a mess so you have to **decode **it I suggest using a tool on the website http://www.unit-conversion.info/texttools/ascii/ to decode and see the value has been transfer over BLE protocol
 
 ```yml
 BLE GATT:
@@ -39,6 +39,8 @@ data:
  051 051 (ascii) => String: => 33 (ascii decode to text)
 meaning: Data from THERMOMETER is 33 
 ```
+---
+
 ##### Dont have board sensor "problem solved"
 > What I would do when i don't have sensor to connect to BLE Board
 
