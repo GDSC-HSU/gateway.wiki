@@ -1,13 +1,14 @@
 Here are some tips for you guys went setting up your local development
 
 ### FACT
-**Our app has a complex system between hardware and software divisions.** so we has to choice weather an easer way to develop our own domain
+**Our app has a complex system between hardware and software divisions.** so we have to choice whether an easer way to develop our own domain
 
 #### 1. Mobile division
+**```still in working process```**
 **if you want to connect to BLE board, camera you has to use real device**
 1. UI side
 
-* This is for local UI/UX development, you will be using custom Flutter Core_Mock architecture for doing it (without BLE and cameara)
+* This is for local UI/UX development, you will be using custom Flutter Core_Mock architecture for doing it (without BLE and camera)
 
 2. Integration side
 
