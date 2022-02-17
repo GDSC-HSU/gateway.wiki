@@ -1,7 +1,7 @@
 Here are some tips for you guys went setting up your local development
 
 ### FACT
-**Our app has a complex system between hardware and software divisions.**
+**Our app has a complex system between hardware and software divisions.** so we has to choice weather an easer way to develop our own domain
 
 #### 1. Mobile division
 **if you want to connect to BLE board, camera you has to use real device**
