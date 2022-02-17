@@ -7,7 +7,7 @@ Here are some tips for you guys went setting up your local development
 **if you want to connect to BLE board, camera you has to use real device**
 1. UI side
 
-* This is for local UI/UX development 
+* This is for local UI/UX development, you will be using custom Flutter Core_Mock architecture for doing it (without BLE and cameara)
 
 2. Integration side
 
