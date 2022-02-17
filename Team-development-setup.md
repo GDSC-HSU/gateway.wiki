@@ -43,7 +43,7 @@ BLE_SENSOR_EMULATOR are [located here]() is a Python script with serial comunica
 
 **```step to use```** 
 
-1. Config your **machine PORT** in the Python script
+1. Config your **```machine PORT```** in the Python script [here](https://github.com/GDSC-HSU/gateway-devices/blob/f8e9ac8967a8b4b7791e6821dc9990c71e83f9cd/serial_taklker.py#L12)
 1. hit enter :>
 1. base on while loop it will call BLE Board to send each package, you could re-configure to your liking
 
