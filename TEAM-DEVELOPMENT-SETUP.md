@@ -8,11 +8,11 @@ Here are some tips for you guys went setting up your local development
 **```still in working process```**
 
 **if you want to connect to BLE board, camera you has to use real device**
-1. UI side
+1. UI side **```mobile simulator```**
 
 * This is for local UI/UX development, you will be using custom Flutter Core_Mock architecture for doing it (without BLE and camera)
 
-2. Integration side
+2. Integration side **```real mobile hardware```**
 
 * This part you need to have BLE board has ours firmware install by the IoT team 
 * Flutter app is already pre-config BLE GATT profile to read custom BLE UUID [here](https://github.com/GDSC-HSU/gateway/blob/master/lib/config/constants/ble_desgin_constants.g.dart)
