@@ -6,17 +6,18 @@ Here are some tips for you guys went setting up your local development
 1. Mobile division
 #### 2. IoT division
 
-Flutter application as an testing suite for IoT BLE is hard-complex to develop. 
+Flutter application as an testing suite for IoT BLE is hard-complex to develop "within our develop recourse and time"
 
-I suggest using [LightBlue® — Bluetooth Low Energy] [IOS](https://apps.apple.com/us/app/lightblue/id557428110) | [Android](https://play.google.com/store/apps/details?id=com.punchthrough.lightblueexplorer&hl=vi&gl=US)
+I suggest using [LightBlue® — Bluetooth Low Energy] [IOS](https://apps.apple.com/us/app/lightblue/id557428110) | [Android](https://play.google.com/store/apps/details?id=com.punchthrough.lightblueexplorer&hl=vi&gl=US) [Window,Mac] also avablie if your machine has BLE
 
-We're using a custom BLE GATT profile which means the UUID will be hard to look at but you guys can base on our documentation [here](https://github.com/GDSC-HSU/gateway-devices.git) where we define our BLE GATT services, characteristics. 
+We're using a custom BLE GATT profile which means the UUID will be hard to look at but you guys can base on our documentation [here](https://github.com/GDSC-HSU/gateway-devices.git) where we define our BLE GATT services, characteristics.
+
+When you get familiar with LightBlue, you will be able to know that every time the BLE board notify LightBlue will get it. But the format is kind of a mess so you have to decode it I suggest using a tool on the website http://www.unit-conversion.info/texttools/ascii/ to decode and see the value has been transfer over BLE protocol
 
 ```mermaid
 sequenceDiagram
     participant IoT
     participant Mobile
-    
     rect rgb(100, 159, 100)
     IoT->>Mobile:devlopemnt_enviorment
     alt is_ble
